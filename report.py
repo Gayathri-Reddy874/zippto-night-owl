@@ -64,8 +64,8 @@ r = [['Issue','Rows affected','Fix','Before → after (rows)'],
  ['legacy_pos stamped in UTC, app in IST','102,224 (17,710 would flip night/day)','Added 5h30m to UTC rows','Mixed → all IST'],
  ['Refunds as negative rows with order_id suffix -R','10,128 raw; 10,005 clean','Strip -R, join to original order, take its date and night flag','0 orphan refunds'],
  ['Cancelled orders','8,661 cancelled (10,005 refund rows are netted, not counted as orders)','Excluded','335,647 rows - 8,661 - 10,005 = 316,981 delivered orders']]
-DASHBOARD_URL = ''  # paste your Streamlit link
-REPO_URL = ''       # paste your GitHub repo link
+DASHBOARD_URL = 'https://zippto-night-owl-bczdwz898fwmzwouatuvmk.streamlit.app/'
+REPO_URL = 'https://github.com/Gayathri-Reddy874/zippto-night-owl'
 links = [P(f'{n}: <link href="{u}" color="blue">{u}</link>') for n, u in [('Live dashboard', DASHBOARD_URL), ('Code and SQL', REPO_URL)] if u]
 story = memo + links + [P('1. Data quality', H), T(r,[170,100,125,110])]
 story += [P('2. Unit economics', H), P('Net revenue = 22% × (GMV - discount) + delivery fee. Margin = net revenue - rider cost (by IST hour) - Rs 7 packaging - night store cost. Night store cost = Rs 2,300 × 16 night-enabled stores × 56 nights, including empty store-nights. Refunds are left out of the headline because the cost sheet formula does not include them; the sensitivity column deducts the full refunded amount. <b>Night orders are not margin-positive.</b>')]
