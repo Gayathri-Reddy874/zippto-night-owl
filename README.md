@@ -17,7 +17,7 @@
 ![Topic](https://img.shields.io/badge/topic-a%2Fb--testing-blue)
 ![Topic](https://img.shields.io/badge/topic-quick--commerce-blue)
 
-[Live dashboard](https://zippto-night-owl-bczdwz898fwmzwouatuvmk.streamlit.app/) · [Report and CFO memo](outputs/Zippto_Report.pdf) · [SQL](sql/)
+
 
 </div>
 
