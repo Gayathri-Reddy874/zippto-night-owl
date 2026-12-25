@@ -97,6 +97,8 @@ AI (Claude) helped write the code and report. Checks and the mistakes it made ar
 
 [GitHub](https://github.com/Gayathri-Reddy874) · [LinkedIn](https://linkedin.com/in/mallareddygari-gayathri) · [Email](mailto:gayathrireddy18125@gmail.com)
 
+---
+
 ## 📄 License
 
 Code is released under the [MIT License](LICENSE). The dataset belongs to the challenge organisers.
